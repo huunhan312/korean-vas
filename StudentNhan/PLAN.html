@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhan 학습 계획</title>
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body data-root="../">
+<nav id="topbar" class="topbar"></nav>
+<main class="page">
+  <h1>🗓 학습 계획 (PLAN)</h1>
+  <p class="meta">과별 주제와 제작 일정입니다. 마감이 없습니다: 날짜가 아니라 과를 셉니다.
+    <span class="en">(No deadline: the plan counts lessons, not dates.)</span></p>
+  <p class="note-en">Lesson topics come from one shared file (assets/course_data.js), so this page, PROGRESS
+    and the home page always show the same list.
+    Rules and section content: README.md (the GitHub repo's front page).</p>
+  <div id="plan-app"></div>
+</main>
+
+<template id="plan-routine">
+  <h2>한 과 공부하는 법: 1시간 × 3회차</h2>
+  <p>요일은 자유입니다. 각 과 페이지가 1회차, 2회차, 3회차로 나뉘어 있습니다.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>회차</th><th>과의 단계</th><th>할 일</th></tr></thead>
+      <tbody>
+        <tr><td><span class="badge">1회차</span> 새 단어</td><td>1 학습 목표 · 2 핵심 어휘 · 3 다이어그램</td>
+          <td>🔊로 듣기. ★ 단어를 소리 내어 말하기. 다이어그램 읽기.</td></tr>
+        <tr><td><span class="badge" style="background:var(--s2)">2회차</span> 단어 쓰기</td>
+          <td>4 읽기 · 5 문형 · 6 헷갈리는 말</td><td>글 읽기. 새 단어로 문장 2–3개 쓰기.</td></tr>
+        <tr><td><span class="badge" style="background:var(--s3)">3회차</span> 확인</td>
+          <td>7 연습 · 8 복습 · 퀴즈</td><td>연습과 복습. 퀴즈. 결과 줄을 Claude에게 보내기.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>가능하면 회차 사이에 하루를 쉬세요. 기억에 더 좋습니다. 꼭 그럴 필요는 없습니다.</li>
+    <li>파트의 마지막 과는 새 단어가 조금 적습니다. 3회차에 파트 복습 퀴즈를 할 시간이 있습니다.</li>
+    <li>한 주를 쉬어도 괜찮습니다. 멈춘 곳에서 다시 시작하세요. 끝나는 날은 없습니다.</li>
+  </ul>
+</template>
+
+<script src="../assets/course_data.js"></script>
+<script src="../glossary/glossary.js"></script>
+<script src="progress_data.js"></script>
+<script src="../assets/course.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# System files from Windows and macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python cache from tools/check_course.py
+__pycache__/
+
+# Backup copies
+*.bak

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhan 학습 진도</title>
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body data-root="../">
+<nav id="topbar" class="topbar"></nav>
+<main class="page">
+  <h1>📈 학습 진도 (PROGRESS)</h1>
+  <p class="meta">내가 어디까지 했는지 여기에서 확인하세요. 마감은 없습니다.</p>
+
+  <div class="box">
+    <p><b>업데이트하는 법 (how to update)</b></p>
+    <ul>
+      <li>퀴즈가 끝나면 결과 줄을 복사해서 Claude에게 보내세요.
+        예: <code>Lesson 3 done, quiz 8/10, missed: 선별관제, 보존기간</code></li>
+      <li>회차 중간이면 이렇게 보내도 됩니다: <code>Lesson 3: 2/3</code></li>
+      <li>Claude가 <code>StudentNhan/progress_data.js</code>를 고치고, 이 페이지가 바뀝니다.
+        직접 고쳐도 됩니다.</li>
+    </ul>
+    <p class="note-en">Claude reads this data before building each new part, and adjusts the pace, the hints
+      and the review words from your quiz results.</p>
+  </div>
+
+  <div id="progress-app"></div>
+</main>
+<script src="../assets/course_data.js"></script>
+<script src="../glossary/glossary.js"></script>
+<script src="progress_data.js"></script>
+<script src="../assets/course.js"></script>
+</body>
+</html>
